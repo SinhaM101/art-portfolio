@@ -1,0 +1,9 @@
+{
+  "name": "art-portfolio",
+  "version": "1.0.0",
+  "description": "Photography portfolio website",
+  "scripts": {
+    "dev": "npx serve",
+    "start": "npx serve"
+  }
+}

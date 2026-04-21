@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garage — Monish Sinha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-content">
+            <div class="sidebar-top">
+                <a href="index.html" class="name">Monish Sinha</a>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Work</a>
+                    <a href="projects.html" class="nav-link active">Projects</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+            </div>
+            <footer class="sidebar-footer">
+                <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link">Instagram</a>
+                <p>© 2023</p>
+            </footer>
+        </div>
+    </aside>
+
+    <!-- Mobile Header -->
+    <header class="mobile-header">
+        <a href="index.html" class="name">Monish Sinha</a>
+        <button class="menu-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <a href="index.html" class="nav-link">Work</a>
+        <a href="projects.html" class="nav-link active">Projects</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <!-- Project Gallery -->
+    <main class="project-gallery">
+        <div class="project-header">
+            <h1 class="project-title">Garage</h1>
+        </div>
+        <div class="project-images">
+            <img src="Garage/Sinha_Monish_PORT-P2-1.jpeg" alt="Garage - Image 1" loading="lazy">
+            <img src="Garage/Sinha_Monish_PORT-P2-2.jpeg" alt="Garage - Image 2" loading="lazy">
+            <img src="Garage/Sinha_Monish_PORT-P2-3.jpeg" alt="Garage - Image 3" loading="lazy">
+            <img src="Garage/Sinha_Monish_PORT-P2-4.jpeg" alt="Garage - Image 4" loading="lazy">
+            <img src="Garage/Sinha_Monish_PORT-P2-5.jpeg" alt="Garage - Image 5" loading="lazy">
+        </div>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous image">&#8249;</button>
+        <img src="" alt="Lightbox image" id="lightbox-img">
+        <button class="lightbox-next" aria-label="Next image">&#8250;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
