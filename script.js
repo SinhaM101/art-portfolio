@@ -64,7 +64,7 @@ const imageData = [
     { src: 'Imperial/Sinha_Monish_Port_P7-3.jpg', project: 'imperial' },
     { src: 'Imperial/Sinha_Monish_Port_P7-4.jpg', project: 'imperial' },
     { src: 'Imperial/Sinha_Monish_Port_P7-5.jpg', project: 'imperial' },
-    // Candid (formerly Project 6)
+    // Candid (formerly Project 6) - H images first, V at end
     { src: 'Candid/Sinha_Monish_Port_P6-1.jpg', project: 'candid' },
     { src: 'Candid/Sinha_Monish_Port_P6-2.jpg', project: 'candid' },
     { src: 'Candid/Sinha_Monish_Port_P6-3.jpg', project: 'candid' },
@@ -72,48 +72,49 @@ const imageData = [
     { src: 'Candid/Sinha_Monish_Port_P6-5.jpg', project: 'candid' },
     { src: 'Candid/Sinha_Monish_Port_P6-6.jpg', project: 'candid' },
     { src: 'Candid/Sinha_Monish_Port_P6-7.jpg', project: 'candid' },
-    { src: 'Candid/Sinha_Monish_Port_P6-8.jpg', project: 'candid' },
-    // $15.99 (formerly Project 5)
+    // $15.99 - H images first
     { src: '$15.99/Sinha_Monish_Port_P5-1.jpg', project: '15-99' },
     { src: '$15.99/Sinha_Monish_Port_P5-2.jpg', project: '15-99' },
-    { src: '$15.99/Sinha_Monish_Port_P5-3.jpg', project: '15-99' },
     { src: '$15.99/Sinha_Monish_Port_P5-4.jpg', project: '15-99' },
     { src: '$15.99/Sinha_Monish_Port_P5-5.jpg', project: '15-99' },
-    // Jaded (formerly Project 4)
+    // Verticals grouped together (Candid V + $15.99 V + Sirens V + Panes V + Recess V)
+    { src: 'Candid/Sinha_Monish_Port_P6-8.jpg', project: 'candid' },
+    { src: '$15.99/Sinha_Monish_Port_P5-3.jpg', project: '15-99' },
+    { src: 'Sirens/Sinha_Monish_PORT-P3-6.jpeg', project: 'sirens' },
+    { src: 'Panes/Sinha_Monish_PORT-P1-5.jpg', project: 'panes' },
+    { src: 'Recess/Sinha_Monish_PH2_P6-6.jpg', project: 'recess' },
+    { src: 'Recess/Sinha_Monish_PH2_P6-7.jpg', project: 'recess' },
+    // Jaded (formerly Project 4) - all H
     { src: 'Jaded/Sinha_Monish_Port_P4-1.jpg', project: 'jaded' },
     { src: 'Jaded/Sinha_Monish_Port_P4-2.jpg', project: 'jaded' },
     { src: 'Jaded/Sinha_Monish_Port_P4-3.jpg', project: 'jaded' },
     { src: 'Jaded/Sinha_Monish_Port_P4-4.jpg', project: 'jaded' },
     { src: 'Jaded/Sinha_Monish_Port_P4-5.jpg', project: 'jaded' },
-    // Sirens (formerly Project 3)
+    // Sirens (formerly Project 3) - H only (V moved above)
     { src: 'Sirens/Sinha_Monish_PORT-P3-1.jpeg', project: 'sirens' },
     { src: 'Sirens/Sinha_Monish_PORT-P3-2.jpeg', project: 'sirens' },
     { src: 'Sirens/Sinha_Monish_PORT-P3-3.jpeg', project: 'sirens' },
     { src: 'Sirens/Sinha_Monish_PORT-P3-4.jpeg', project: 'sirens' },
     { src: 'Sirens/Sinha_Monish_PORT-P3-5.jpeg', project: 'sirens' },
-    { src: 'Sirens/Sinha_Monish_PORT-P3-6.jpeg', project: 'sirens' },
-    // Garage (formerly Project 2)
+    // Garage (formerly Project 2) - all H
     { src: 'Garage/Sinha_Monish_PORT-P2-1.jpeg', project: 'garage' },
     { src: 'Garage/Sinha_Monish_PORT-P2-2.jpeg', project: 'garage' },
     { src: 'Garage/Sinha_Monish_PORT-P2-3.jpeg', project: 'garage' },
     { src: 'Garage/Sinha_Monish_PORT-P2-4.jpeg', project: 'garage' },
     { src: 'Garage/Sinha_Monish_PORT-P2-5.jpeg', project: 'garage' },
-    // Panes (formerly Project 1)
+    // Panes (formerly Project 1) - H only (V moved above)
     { src: 'Panes/Sinha_Monish_PORT-P1-1.jpg.jpg', project: 'panes' },
     { src: 'Panes/Sinha_Monish_PORT-P1-2.jpg', project: 'panes' },
     { src: 'Panes/Sinha_Monish_PORT-P1-3.jpg', project: 'panes' },
     { src: 'Panes/Sinha_Monish_PORT-P1-4.jpg', project: 'panes' },
-    { src: 'Panes/Sinha_Monish_PORT-P1-5.jpg', project: 'panes' },
     { src: 'Panes/Sinha_Monish_PORT-P1-6.jpg', project: 'panes' },
     { src: 'Panes/Sinha_Monish_PORT-P1-7.jpg', project: 'panes' },
-    // Recess (formerly Project 0)
+    // Recess (formerly Project 0) - H only (V moved above)
     { src: 'Recess/Sinha_Monish_PH2_P6-1.jpg', project: 'recess' },
     { src: 'Recess/Sinha_Monish_PH2_P6-2.jpg', project: 'recess' },
     { src: 'Recess/Sinha_Monish_PH2_P6-3.jpg', project: 'recess' },
     { src: 'Recess/Sinha_Monish_PH2_P6-4.jpg', project: 'recess' },
     { src: 'Recess/Sinha_Monish_PH2_P6-5.jpg', project: 'recess' },
-    { src: 'Recess/Sinha_Monish_PH2_P6-6.jpg', project: 'recess' },
-    { src: 'Recess/Sinha_Monish_PH2_P6-7.jpg', project: 'recess' },
 ];
 
 // DOM Elements
