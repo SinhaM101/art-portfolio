@@ -1,10 +1,14 @@
 // Image data - order: 2025, 2024, then 2023 projects
 const imageData = [
-    // Mujedar Light (2025)
-    { src: 'Mujedar Light/1.jpg', project: 'mujedar-light' },
-    { src: 'Mujedar Light/2.jpg', project: 'mujedar-light' },
-    { src: 'Mujedar Light/3.jpg', project: 'mujedar-light' },
-    { src: 'Mujedar Light/4.jpg', project: 'mujedar-light' },
+    // Lucent (2025)
+    { src: 'Lucent/1.jpg', project: 'lucent' },
+    { src: 'Lucent/2.jpg', project: 'lucent' },
+    { src: 'Lucent/3.jpg', project: 'lucent' },
+    { src: 'Lucent/4.jpg', project: 'lucent' },
+    // Elysian (2025)
+    { src: 'Elysian/_DSC8519.jpg', project: 'elysian' },
+    { src: 'Elysian/_DSC8537.jpg', project: 'elysian' },
+    { src: 'Elysian/_DSC8605.jpg', project: 'elysian' },
     // Cycles (Project 14 - 2024)
     { src: 'Cycles/Sinha_Monish_P14-1.jpg', project: 'cycles' },
     { src: 'Cycles/Sinha_Monish_P14-2.jpg', project: 'cycles' },
