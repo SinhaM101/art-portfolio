@@ -1,5 +1,15 @@
 // Image data - order: 2025, 2024, then 2023 projects
 const imageData = [
+    // Liminal (2025)
+    { src: 'Liminal/1.jpg', project: 'liminal' },
+    { src: 'Liminal/2.jpg', project: 'liminal' },
+    { src: 'Liminal/3.jpg', project: 'liminal' },
+    { src: 'Liminal/4.jpg', project: 'liminal' },
+    { src: 'Liminal/5.jpg', project: 'liminal' },
+    // Vail (2025)
+    { src: 'Vail/1.jpg', project: 'vail' },
+    { src: 'Vail/2.jpg', project: 'vail' },
+    { src: 'Vail/3.jpg', project: 'vail' },
     // Lucent (2025)
     { src: 'Lucent/1.jpg', project: 'lucent' },
     { src: 'Lucent/2.jpg', project: 'lucent' },
